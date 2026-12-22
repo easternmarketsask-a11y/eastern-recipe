@@ -13,8 +13,8 @@
       "section": "tonight",
       "kind": "dish",
       "priority": 100,
-      "image": "assets/images/hotpot-platter.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/在家涮火锅.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "火锅",
         "羊肉",
@@ -252,8 +252,8 @@
       "section": "tonight",
       "kind": "dish",
       "priority": 93,
-      "image": "assets/images/braised-beef-brisket.jpg",
-      "image_credit": "cc",
+      "image": "assets/images/recipe-p0-20261221/红烧牛腩.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "牛肉",
         "红烧",
@@ -757,8 +757,8 @@
       "section": "tonight",
       "kind": "dish",
       "priority": 92,
-      "image": "assets/images/tomato-beef-brisket.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/番茄牛腩.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "牛肉",
         "番茄",
@@ -1241,8 +1241,8 @@
       "kind": "dish",
       "fresh": true,
       "priority": 95,
-      "image": "assets/images/beef-brisket-noodle-soup.jpg",
-      "image_credit": "",
+      "image": "assets/images/recipe-p0-20261221/牛腩汤河粉.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "牛肉",
         "河粉",
@@ -2385,8 +2385,8 @@
       "section": "veg",
       "kind": "dish",
       "priority": 75,
-      "image": "assets/images/veg-celtuce-garlic.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/清炒莴笋丝.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "素菜",
         "清爽",
@@ -2444,8 +2444,8 @@
       "section": "veg",
       "kind": "dish",
       "priority": 78,
-      "image": "assets/images/veg-enoki-cold.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/凉拌金针菇.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "素菜",
         "凉菜",
@@ -2576,8 +2576,8 @@
       "section": "veg",
       "kind": "dish",
       "priority": 74,
-      "image": "assets/images/veg-lotus-cold.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/凉拌藕片.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "素菜",
         "凉菜",
@@ -2897,8 +2897,8 @@
       "section": "soup",
       "kind": "dish",
       "priority": 74,
-      "image": "assets/images/veg-wawacai-soup.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/上汤娃娃菜.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "家常",
         "汤菜",
@@ -2907,7 +2907,7 @@
       "steps": [
         "娃娃菜竖切几瓣。",
         "蒜末爆香,加高汤或清水煮开,下娃娃菜煮软。",
-        "可加咸蛋/皮蛋增香,淋汤即可。"
+        "咸蛋和皮蛋剥壳切碎下汤同煮约1分钟，淋汤即可。"
       ],
       "ingredients": [
         {
@@ -2928,13 +2928,22 @@
           ]
         },
         {
-          "label": "鸡蛋",
+          "label": "熟咸鸭蛋",
           "qty": "1个",
-          "code": "055799103098",
-          "required": false,
+          "code": "800794005294",
+          "required": true,
           "alt": [
-            "鸡子",
-            "土鸡蛋"
+            "咸蛋",
+            "咸鸭蛋"
+          ]
+        },
+        {
+          "label": "皮蛋",
+          "qty": "1个",
+          "code": "800794005157",
+          "required": true,
+          "alt": [
+            "松花蛋"
           ]
         }
       ],
@@ -3720,8 +3729,8 @@
       "section": "seafood",
       "kind": "ready",
       "priority": 84,
-      "image": "assets/images/moyuwan.jpg",
-      "image_credit": "cc",
+      "image": "assets/images/recipe-p0-20261221/墨鱼丸.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "海鲜",
         "丸子",
@@ -3730,7 +3739,7 @@
       ],
       "steps": [
         "墨鱼丸无需解冻，直接下入沸腾的火锅汤底或清汤中。",
-        "中火煮4-5分钟至丸子浮起、受热膨胀即可食用。",
+        "中火煮4-5分钟至丸子浮起、受热膨胀后，下生菜烫约30秒，盛出撒葱花即可食用。",
         "也可串签后烧烤，外焦里嫩别有风味。"
       ],
       "ingredients": [
@@ -3742,6 +3751,24 @@
           "alt": [
             "鱼蛋",
             "鱼圆"
+          ]
+        },
+        {
+          "label": "生菜",
+          "qty": "2-3叶",
+          "code": "Yscysc",
+          "required": false
+        },
+        {
+          "label": "小葱",
+          "qty": "1根（切葱花）",
+          "code": "HFCXCXC",
+          "product_id": "MZsuzPa1FRxGHG77tEQZ",
+          "required": false,
+          "alt": [
+            "大葱",
+            "香葱",
+            "青葱"
           ]
         }
       ],
@@ -3926,8 +3953,8 @@
       "section": "tonight",
       "kind": "dish",
       "priority": 87,
-      "image": "assets/images/yuxiang-doufu-ai-202609.jpg",
-      "image_credit": "AI-generated illustration; OpenAI imagegen, 2026-09-29",
+      "image": "assets/images/recipe-p0-20261221/鱼香豆腐.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "豆腐",
         "家常菜",
@@ -4342,8 +4369,8 @@
       "section": "other",
       "kind": "dish",
       "priority": 68,
-      "image": "assets/images/fuzhu-charou.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/腐竹炒肉.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "腐竹",
         "猪肉",
@@ -4744,8 +4771,8 @@
       "section": "staple",
       "kind": "dish",
       "priority": 84,
-      "image": "assets/images/niurou-lamian.jpg",
-      "image_credit": "cc",
+      "image": "assets/images/recipe-p0-20261221/牛肉拉面.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "面条",
         "牛肉",
@@ -4914,8 +4941,8 @@
       "section": "cantonese",
       "kind": "dish",
       "priority": 96,
-      "image": "assets/images/cant-douchi-paigu.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/豉汁蒸排骨.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "粤菜",
         "蒸",
@@ -5001,8 +5028,8 @@
       "section": "cantonese",
       "kind": "dish",
       "priority": 92,
-      "image": "assets/images/cant-suanrong-fensi-shanbei.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/蒜蓉粉丝蒸扇贝.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "粤菜",
         "蒸",
@@ -5292,8 +5319,8 @@
       "section": "cantonese",
       "kind": "dish",
       "priority": 93,
-      "image": "assets/images/cant-lawei-baozaifan.jpg",
-      "image_credit": "self",
+      "image": "assets/images/recipe-p0-20261221/腊味煲仔饭.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "粤菜",
         "煲仔饭",
@@ -5368,8 +5395,8 @@
       "section": "cantonese",
       "kind": "dish",
       "priority": 90,
-      "image": "assets/images/cant-mizhi-chashao.jpg",
-      "image_credit": "cc",
+      "image": "assets/images/recipe-p0-20261221/蜜汁叉烧.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "粤菜",
         "烧腊",
@@ -8252,17 +8279,18 @@
     },
     {
       "id": "arctic-surf-clam",
-      "name_cn": "北极贝",
-      "name_en": "Arctic Surf Clams",
+      "name_cn": "北极贝刺身",
+      "name_en": "Arctic Surf Clam Sashimi",
       "aliases": [
         "北极贝",
-        "Arctic Surf Clams"
+        "Arctic Surf Clams",
+        "北极贝刺身"
       ],
       "section": "seafood",
       "kind": "dish",
       "priority": 96,
-      "image": "assets/images/arctic-surf-clam-ai-202611.jpg",
-      "image_credit": "AI-generated illustration; Muse Image, 2026-11-03",
+      "image": "assets/images/recipe-p0-20261221/北极贝刺身.webp",
+      "image_credit": "AI-generated illustration; Rocky P0 2026-12-21",
       "tags": [
         "北极贝",
         "海鲜",
@@ -8282,22 +8310,21 @@
           "required": false
         },
         {
-          "label": "小葱",
-          "qty": "1根",
-          "code": "HFCXCXC",
-          "product_id": "MZsuzPa1FRxGHG77tEQZ",
+          "label": "山葵酱（芥末）",
+          "qty": "少许",
+          "code": "074880020120",
           "required": false,
           "alt": [
-            "大葱",
-            "香葱",
-            "青葱"
+            "芥末",
+            "青芥辣",
+            "wasabi"
           ]
         }
       ],
       "steps": [
         "约15分钟，另计解冻，2–3人份。整袋是1公斤，这一碟用半袋。放冰箱冷藏化开，不要泡热水，也不要化了再冻。",
         "冲洗后斜刀切薄片。当天吃完。",
-        "生抽做蘸汁，有芥末就加一点，葱切细撒上。",
+        "生抽倒小碟做蘸汁，配少许芥末（山葵酱）即可，不放葱、不配柠檬和莳萝。",
         "不想生吃：水烧开，贝片焯20–30秒就捞。再久就老了。"
       ],
       "minutes": 15,
